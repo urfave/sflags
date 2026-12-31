@@ -1,6 +1,6 @@
 module github.com/urfave/sflags
 
-go 1.21.5
+go 1.25.0
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
@@ -11,7 +11,7 @@ require (
 	github.com/stretchr/testify v1.9.0
 	github.com/urfave/cli/v2 v2.27.5
 	github.com/urfave/cli/v3 v3.0.0-alpha9.3
-	golang.org/x/text v0.19.0
+	golang.org/x/text v0.39.0
 )
 
 require (

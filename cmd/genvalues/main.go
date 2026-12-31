@@ -528,7 +528,7 @@ func fatalIfError(err error) {
 
 // removeNon removes \nn\n from string
 func removeNon(src string) string {
-	return strings.Replace(src, "\\nn\n", "", -1)
+	return strings.ReplaceAll(src, "\\nn\n", "")
 }
 
 func main() {
