@@ -209,7 +209,7 @@ func ParseStruct(cfg interface{}, optFuncs ...OptFunc) ([]*Flag, error) {
 		return nil, errors.New("object cannot be nil")
 	}
 	v := reflect.ValueOf(cfg)
-	if v.Kind() != reflect.Ptr {
+	if v.Kind() != reflect.Pointer {
 		return nil, errors.New("object must be a pointer to struct or interface")
 	}
 	if v.IsNil() {
@@ -238,7 +238,7 @@ func parseVal(value reflect.Value, optFuncs ...OptFunc) ([]*Flag, Value) {
 	}
 
 	switch value.Kind() {
-	case reflect.Ptr:
+	case reflect.Pointer:
 		if value.IsNil() {
 			value.Set(reflect.New(value.Type().Elem()))
 		}

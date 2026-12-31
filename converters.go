@@ -12,5 +12,5 @@ func camelToFlag(s, flagDivider string) string {
 
 // transform s from flag-case to CAMEL_CASE
 func flagToEnv(s, flagDivider, envDivider string) string {
-	return strings.ToUpper(strings.Replace(s, flagDivider, envDivider, -1))
+	return strings.ToUpper(strings.ReplaceAll(s, flagDivider, envDivider))
 }
